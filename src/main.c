@@ -153,6 +153,6 @@ int main() {
     // };
         float distance = (node1.x - node2.x) * (node1.x - node2.x) + (node1.y - node2.y) * (node1.y - node2.y);
 
-        printf("the distance is: %.2f\n", distance);
+        printf("the distance is: %.2f\n", distance );
      return 0;
 }
