@@ -72,11 +72,6 @@ struct Node10 {
     int connected;
 };
 
-
-float distance_calc(){
-    return 0;
-};
-
 int main() {
     printf("starting\n");
 
@@ -153,6 +148,11 @@ int main() {
     printf("Y: %.2f\n", node10.y);
 
 
+    //for (int i = 0; i < 10; i++) {
+    //
+    // };
+        float distance = (node1.x - node2.x) * (node1.x - node2.x) + (node1.y - node2.y) * (node1.y - node2.y);
 
+        printf("the distance is: %.2f\n", distance);
      return 0;
 }
